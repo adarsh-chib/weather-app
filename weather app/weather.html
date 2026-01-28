@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+  <body>
+    <main class="main_container">
+      <header class="search-box">
+        <form action="" id="my-form">
+          <input type="search" id="search_bar" placeholder="search city" />
+          <button class="search_bar_button">
+            <svg
+              class="search-icon"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle
+                cx="11"
+                cy="11"
+                r="7"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+              <line
+                x1="16.65"
+                y1="16.65"
+                x2="21"
+                y2="21"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </form>
+      </header>
+
+      <div class="weather-info visible" id="landing">
+        <div class="same weather-img">
+          <img src="./sketch-8825072_1280-removebg-preview.png" alt="" />
+        </div>
+        <div class="same weather-info">
+          <h2>Search City</h2>
+          <p>find out the weather conditions of the city</p>
+        </div>
+      </div>
+
+      <!-- -------------------------------------------------------------------- -->
+      <div class="weather-info2 hidden" id="weather">
+        <div class="same2">
+          <img id="weather-condition" src="./images/cloudy.png" alt="" />
+        </div>
+        <p class="weather-info11"></p>
+        <div class="aqi_temp">
+          <div class="aqi-info">
+            <div>
+              <svg
+                width="28"
+                height="28"
+                viewBox="0 0 400 80"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <!-- Good -->
+                <rect x="0" y="20" width="80" height="30" fill="#00e400" />
+                <text x="40" y="65" text-anchor="middle" font-size="12">
+                  Good
+                </text>
+
+                <!-- Moderate -->
+                <rect x="80" y="20" width="80" height="30" fill="#ffff00" />
+                <text x="120" y="65" text-anchor="middle" font-size="12">
+                  Moderate
+                </text>
+
+                <!-- Unhealthy for Sensitive -->
+                <rect x="160" y="20" width="80" height="30" fill="#ff7e00" />
+                <text x="200" y="65" text-anchor="middle" font-size="10">
+                  Unhealthy (S)
+                </text>
+
+                <!-- Unhealthy -->
+                <rect x="240" y="20" width="80" height="30" fill="#ff0000" />
+                <text x="280" y="65" text-anchor="middle" font-size="12">
+                  Unhealthy
+                </text>
+
+                <!-- Very Unhealthy -->
+                <rect x="320" y="20" width="80" height="30" fill="#8f3f97" />
+                <text x="360" y="65" text-anchor="middle" font-size="10">
+                  Very Unhealthy
+                </text>
+              </svg>
+            </div>
+            <div>
+              <p class="p1 current_aqi">50%</p>
+              <p class="p2">AQI</p>
+            </div>
+          </div>
+          <div class="temp_c-f same2">
+            <div>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M14 14.76V5a2 2 0 0 0-4 0v9.76a4 4 0 1 0 4 0Z"
+                  fill="#ff6b6b"
+                />
+              </svg>
+            </div>
+            <div class="flex_para">
+              <p class="p1 cur-temprature">22°C</p>
+              <p class="p2 city-name">Chandigarh</p>
+            </div>
+          </div>
+        </div>
+        <div class="humidity_wind-speed same2">
+          <div class="humidity">
+            <div>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 3s6 7 6 11a6 6 0 1 1-12 0c0-4 6-11 6-11Z"
+                  fill="#38d9a9"
+                />
+              </svg>
+            </div>
+            <div class="flex_para">
+              <p class="p1 humidity-info">50%</p>
+              <p class="p2">Humidity</p>
+            </div>
+          </div>
+          <div class="wind-speed">
+            <div>
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M3 12h13a3 3 0 1 0-3-3"
+                  stroke="#4dabf7"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <path
+                  d="M3 18h9a2 2 0 1 1-2 2"
+                  stroke="#4dabf7"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </div>
+            <div class="flex_para">
+              <p class="p1 windspeed-info">15 km/h</p>
+              <p class="p2">Wind Speed</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script src="./main.js"></script>
+  </body>
+</html>
