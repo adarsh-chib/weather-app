@@ -31,7 +31,7 @@ body::before{
 
 .main_container{
     border: solid;
-    height: 500px;
+    height: 550px;
     width: 400px;
     z-index: 1;
     backdrop-filter: blur(100px);

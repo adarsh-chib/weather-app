@@ -14,7 +14,7 @@ const input = document.getElementById('search_bar');
 
 
 const API_KEY = "70804068b3b342b88c152912262201";
-const BASE_URL = "http://api.weatherapi.com/v1/current.json";
+const BASE_URL = "https://api.weatherapi.com/v1/current.json";
 
 form.addEventListener("submit",(e)=>{
   e.preventDefault()
