@@ -1,9 +1,10 @@
 {
   "cleanUrls": true,
+  "trailingSlash": false,
   "rewrites": [
     {
-      "source": "/",
-      "destination": "/weather.html"
+      "source": "/(.*)",
+      "destination": "/index.html"
     }
   ]
 }
