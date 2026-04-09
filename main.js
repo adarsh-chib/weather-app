@@ -26,7 +26,7 @@ form.addEventListener("submit",(e)=>{
     return;
   }
 
-  fetch(`${BASE_URL}?key=${API_KEY}&q=${cityName}&aqi=yes`)
+  fetch(`${BASE_URL}?key=${API_KEY}&q=${encodeURIComponent(cityName)}&aqi=yes`)
     .then(response => {
       if (!response.ok) {
         throw new Error("City not found");
